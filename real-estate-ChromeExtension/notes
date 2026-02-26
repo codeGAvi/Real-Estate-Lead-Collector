@@ -1,0 +1,12 @@
+
+Full layered architecture visual of chrome extractor:
+
+Layer 1: Primary selector
+        ↓
+Layer 2: Backup selector
+        ↓
+Layer 3: Regex fallback
+        ↓
+Layer 4: Site-specific extractor
+        ↓
+Layer 5: Default fallback

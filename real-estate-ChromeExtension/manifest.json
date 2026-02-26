@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Real Estate Lead Collector",
+  "version": "1.0",
+  "description": "Collect and save real estate leads to backend(DATABASE)",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+
+  "host_permissions": [
+    "http://localhost:8080/*"
+  ],
+
+  "content_scripts":[
+    {
+      "matches": ["<all_urls>"],
+      "js":["content.js"]
+    }
+  ]
+}
